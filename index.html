@@ -239,8 +239,8 @@ body.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 /* about */
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
-.portrait{aspect-ratio:4/5;border-radius:20px;background:linear-gradient(160deg,#e5f0fd,#e3f7f7);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:14px;border:2px dashed #c9d6e6;position:relative}
-.portrait .init{font-size:64px;font-weight:800;color:var(--ink);opacity:.85;letter-spacing:-.04em}
+.portrait{aspect-ratio:4/5;border-radius:20px;background:linear-gradient(160deg,#e5f0fd,#e3f7f7);overflow:hidden;box-shadow:var(--sh2);position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .why{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
 .why div{background:#fff;box-shadow:var(--sh);border-radius:12px;padding:16px}
 .why b{display:block;font-size:16px;margin-bottom:2px}
@@ -599,7 +599,7 @@ footer{padding:56px 0 40px;font-size:15px;color:var(--slate)}
 <!-- A PROPOS -->
 <section id="apropos" class="alt">
   <div class="wrap about">
-    <div class="portrait rv"><div><div class="init">JMC</div>Photo de Joël<br>à ajouter</div></div>
+    <div class="portrait rv"><img src="assets/joel-mabika-tshingomba.webp" width="640" height="800" loading="lazy" decoding="async" alt="Joël Mabika Tshingomba, fondateur d'OpenSphere"></div>
     <div class="rv">
       <div class="eyebrow">À propos</div>
       <h2>Joël Mabika Tshingomba,<br>fondateur d'OpenSphere.</h2>
